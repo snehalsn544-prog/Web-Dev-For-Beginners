@@ -41,7 +41,7 @@ This assignment challenges you to apply contemporary web design patterns, implem
 - **Primary color**: Choose a professional color for buttons and highlights
 - **Secondary color**: Complementary color for accents and secondary actions
 - **Neutral colors**: Grays for text, borders, and backgrounds
-- **Success/Error colors**: Green for success states, red for errors
+- **Success/Error states**: Use green for success and red for errors, but never rely on color alone; include a clear text label or icon for each state.
 
 #### Typography
 - **Heading hierarchy**: Clear distinction between H1, H2, and H3 elements
