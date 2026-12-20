@@ -106,11 +106,11 @@ To further your education, we highly recommend exploring [Microsoft Learn](https
 This curriculum has a development environment ready to go! As you get started you can choose to run the curriculum in a [Codespace](https://github.com/features/codespaces/) (_a browser-based, no installs needed environment_), or locally on your computer using a text editor such as [Visual Studio Code](https://code.visualstudio.com/?WT.mc_id=academic-77807-sagibbon).
 
 #### Create your repository
-For you to easily save your work, it is recommended that you create your own copy of this repository. You can do this by clicking the **Use this template** button at the top of the page. This will create a new repository in your GitHub account with a copy of the curriculum.
+To save your work in your own GitHub account, first fork this repository using the **Fork** button at the top-right of the page. Then clone your fork (not the original Microsoft repository) to your computer.
 
 Follow these steps:
-1. **Fork the Repository**: Click on the "Fork" button at the top-right corner of this page.
-2. **Clone the Repository**:   `git clone https://github.com/microsoft/Web-Dev-For-Beginners.git`
+1. **Fork the Repository**: Click the **Fork** button at the top-right of this page.
+2. **Clone your fork**: Copy the URL from the **Code** button on your fork's GitHub page, then run `git clone <your-fork-url>` in your terminal.
 
 #### Running the curriculum in a Codespace
 
